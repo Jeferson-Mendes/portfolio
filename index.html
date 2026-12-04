@@ -3,16 +3,16 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Jeferson Mendes · Backend Developer</title>
+    <title>Jeferson Mendes · Engenheiro de Software Backend</title>
     <meta
       name="description"
-      content="Jeferson Mendes — Desenvolvedor Back-End com 5+ anos em APIs, microsserviços e arquitetura orientada a eventos para fintech, proptech, apostas, saúde, agro e eventos. .NET, Node.js, NestJS, AWS."
+      content="Jeferson Mendes — Engenheiro de Software Backend com 5+ anos em APIs, microsserviços e sistemas orientados a eventos: pagamentos, ledger double-entry, tempo real e proptech. Node.js, TypeScript, NestJS, PostgreSQL, AWS."
     />
     <meta name="author" content="Jeferson Mendes" />
-    <meta property="og:title" content="Jeferson Mendes · Backend Developer" />
+    <meta property="og:title" content="Jeferson Mendes · Engenheiro de Software Backend" />
     <meta
       property="og:description"
-      content="Back-end para problemas complexos em fintech, proptech, apostas, saúde, agro e eventos. .NET · Node.js · NestJS · AWS."
+      content="Back-end para problemas complexos: pagamentos, ledger, tempo real e proptech. Node.js · TypeScript · NestJS · AWS."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://jefersonmendes.dev.br/" />
@@ -27,13 +27,13 @@
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="Jeferson Mendes · Desenvolvedor Back-End — Problemas complexos, back-end confiável."
+      content="Jeferson Mendes · Engenheiro de Software Backend — Problemas complexos, back-end confiável."
     />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Jeferson Mendes · Backend Developer" />
+    <meta name="twitter:title" content="Jeferson Mendes · Engenheiro de Software Backend" />
     <meta
       name="twitter:description"
-      content="Back-end para problemas complexos em fintech, proptech, apostas, saúde, agro e eventos. .NET · Node.js · NestJS · AWS."
+      content="Back-end para problemas complexos: pagamentos, ledger, tempo real e proptech. Node.js · TypeScript · NestJS · AWS."
     />
     <meta
       name="twitter:image"
@@ -688,18 +688,27 @@
         text-transform: uppercase;
         letter-spacing: 0.06em;
       }
-      .project ul {
+      .project + .project {
+        margin-top: 14px;
+      }
+      .project ul,
+      .checks {
         list-style: none;
         display: grid;
         gap: 10px;
       }
-      .project li {
+      .checks {
+        margin-top: 8px;
+      }
+      .project li,
+      .checks li {
         position: relative;
         padding-left: 18px;
         color: var(--muted);
         font-size: 15px;
       }
-      .project li::before {
+      .project li::before,
+      .checks li::before {
         content: "";
         position: absolute;
         left: 2px;
@@ -770,24 +779,6 @@
       }
 
       /* evolução */
-      .wip {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        font-family: var(--mono);
-        font-size: 12px;
-        color: var(--muted);
-        border: 1px dashed var(--line);
-        padding: 4px 11px;
-        border-radius: 99px;
-        margin: -12px 0 28px;
-      }
-      .wip .dot {
-        width: 7px;
-        height: 7px;
-        background: var(--debit);
-        animation: none;
-      }
       .learn {
         display: grid;
         gap: 14px;
@@ -806,23 +797,6 @@
         border-radius: 5px;
         display: inline-block;
         margin-bottom: 10px;
-      }
-      .learn .soon {
-        border: 1px dashed var(--line);
-        border-radius: 14px;
-        padding: 24px;
-        display: grid;
-        align-content: center;
-        gap: 6px;
-        color: var(--muted);
-      }
-      .learn .soon h3 {
-        font-size: 17px;
-        color: var(--text);
-        letter-spacing: -0.01em;
-      }
-      .learn .soon p {
-        font-size: 14.5px;
       }
 
       /* contact */
@@ -914,15 +888,16 @@
         <div class="hero">
           <div>
             <span class="status"
-              ><span class="dot"></span> Ceará, Brasil · remoto</span
+              ><span class="dot"></span> Ceará, Brasil · remoto · disponível
+              agora</span
             >
             <h1>Problemas complexos, <em>back-end confiável</em>.</h1>
             <p class="lede">
-              Sou Jeferson Mendes, desenvolvedor back-end com mais de 5 anos
-              construindo APIs, microsserviços e plataformas orientadas a
-              eventos para fintech, proptech, apostas, saúde, agro e eventos.
-              Gosto de entender o problema a fundo antes de escrever a primeira
-              linha.
+              Sou Jeferson Mendes, engenheiro de software backend com mais de 5
+              anos construindo APIs, microsserviços e sistemas orientados a
+              eventos com Node.js, TypeScript e NestJS. De ledger de pagamentos a
+              tempo real em escala, gosto de entender o problema a fundo antes
+              de escrever a primeira linha.
             </p>
             <div class="cta">
               <a class="btn primary" href="#contato">Vamos conversar</a>
@@ -974,33 +949,45 @@
             <h2>Entender o negócio primeiro. O código vem depois.</h2>
             <p>
               Comecei numa <strong>software house</strong>, onde cada projeto
-              era um mundo novo: saúde, agronegócio, eventos. Isso me ensinou a
-              aprender domínios rápido, fazer as perguntas certas e transformar
-              regras de negócio confusas em sistemas claros.
+              era um mundo novo: saúde, eventos, varejo, agronegócio. Isso me
+              ensinou a aprender domínios rápido, fazer as perguntas certas e
+              transformar regras de negócio confusas em sistemas claros.
             </p>
             <p>
-              Depois atuei numa <strong>proptech</strong>, mantendo e evoluindo
-              um monolito legado em C# / .NET que sustentava os dois principais
-              produtos da empresa, e hoje trabalho com
-              <strong>fintech e apostas</strong>: pagamentos com
-              ledger/double-entry, comunicação em tempo real e processamento
-              assíncrono em ambientes de alta demanda.
+              Depois fui para uma <strong>proptech</strong>, evoluindo o CRM e
+              o CMS usados por mais de 8 mil imobiliárias: mantive estável um
+              monolito legado em C# / .NET enquanto novos serviços nasciam em
+              Node.js e NestJS. Nos últimos anos trabalhei com
+              <strong>pagamentos</strong>: fui responsável pelo ledger
+              double-entry de um sistema de subadquirência com mais de 100 mil
+              transações por mês, integrei a Pagar.me de ponta a ponta e
+              construí comunicação em tempo real para milhares de usuários
+              simultâneos.
             </p>
             <p>
-              O que conecta tudo isso é a forma de trabalhar:
+              Atuo como <strong>referência técnica</strong>: oriento devs júnior
+              e estagiários, participo das decisões de arquitetura e conduzo
+              code reviews. O que conecta tudo é a forma de trabalhar:
               <strong>pensamento analítico</strong>, gosto por problemas
-              difíceis, colaboração em times ágeis e calma quando o sistema está
-              em produção e a pressão aperta. Uso
-              <strong>IA no dia a dia</strong> (Claude, GitHub Copilot) para
-              acelerar sem abrir mão de qualidade.
+              difíceis e calma quando o sistema está em produção e a pressão
+              aperta. Uso <strong>IA no dia a dia</strong> (Claude, GitHub
+              Copilot) para acelerar sem abrir mão de qualidade.
             </p>
           </div>
           <div class="stats reveal">
             <div class="stat"><b>5+</b><span>anos em back-end</span></div>
             <div class="stat">
-              <b>7</b><span>domínios de negócio diferentes</span>
+              <b>100 mil+</b><span>transações por mês no ledger que mantive</span>
             </div>
-            <div class="stat"><b>5</b><span>linguagens no currículo</span></div>
+            <div class="stat">
+              <b>8 mil+</b><span>imobiliárias usando os produtos que evoluí</span>
+            </div>
+            <div class="stat">
+              <b>5 mil</b><span>usuários simultâneos em tempo real</span>
+            </div>
+            <div class="stat">
+              <b>−90%</b><span>no tempo de carregamento com CDN</span>
+            </div>
             <div class="stat">
               <b>IFCE</b><span>Bacharel em Sistemas de Informação</span>
             </div>
@@ -1022,37 +1009,40 @@
               <span class="dk">fintech</span>
               <h4>Pagamentos</h4>
               <p>
-                Ledger double-entry, integrações com provedores e consistência
-                de transações.
+                Ledger double-entry de subadquirência e Pagar.me com cartão,
+                PIX, boleto e transferências.
               </p>
             </div>
             <div class="dom reveal">
-              <span class="dk">apostas</span>
-              <h4>Plataforma de apostas</h4>
-              <p>Alta demanda, tempo real via Socket e baixa latência.</p>
+              <span class="dk">tempo real</span>
+              <h4>Plataforma online</h4>
+              <p>
+                Sockets para até 5 mil usuários simultâneos, CDN e filas nos
+                picos.
+              </p>
             </div>
             <div class="dom reveal">
               <span class="dk">proptech</span>
               <h4>Imobiliário</h4>
               <p>
-                CRM e CMS para o mercado imobiliário, com assinatura digital e
-                DNS.
+                CRM e CMS usados por mais de 8 mil imobiliárias, com assinatura
+                digital e DNS.
               </p>
             </div>
             <div class="dom reveal">
               <span class="dk">saúde</span>
-              <h4>Saúde</h4>
-              <p>APIs para sistemas do setor de saúde.</p>
+              <h4>Plantões médicos</h4>
+              <p>API de um aplicativo para gestão e aquisição de plantões.</p>
             </div>
             <div class="dom reveal">
-              <span class="dk">agro</span>
-              <h4>Agronegócio</h4>
-              <p>APIs, dashboards e sistemas analíticos para o campo.</p>
+              <span class="dk">varejo · agro</span>
+              <h4>Fruticultura</h4>
+              <p>Integração do ponto de venda com serviços externos.</p>
             </div>
             <div class="dom reveal">
               <span class="dk">eventos</span>
-              <h4>Eventos</h4>
-              <p>Back-end para gestão e operação de eventos.</p>
+              <h4>Ingressos</h4>
+              <p>API de venda online de ingressos com pagamento integrado.</p>
             </div>
             <div class="dom reveal">
               <span class="dk">pesquisa</span>
@@ -1192,11 +1182,11 @@
                   />
                 </svg>
               </div>
-              <h4>IA aplicada ao desenvolvimento</h4>
+              <h4>IA no produto e no dia a dia</h4>
               <p>
-                Uso Claude e GitHub Copilot para explorar soluções, revisar e
-                acelerar entregas, sempre com senso crítico sobre o que vai para
-                produção.
+                Integro LLMs como o Google Gemini em APIs, com confirmação
+                humana sobre o resultado, e uso Claude e GitHub Copilot para
+                acelerar entregas com senso crítico.
               </p>
             </div>
             <div class="sk reveal">
@@ -1214,10 +1204,10 @@
                   />
                 </svg>
               </div>
-              <h4>Liderança técnica</h4>
+              <h4>Referência técnica</h4>
               <p>
-                Definição de padrões de arquitetura e condução de revisões
-                técnicas do time.
+                Oriento devs júnior e estagiários, participo das decisões de
+                arquitetura e conduzo code reviews do time.
               </p>
             </div>
             <div class="sk reveal">
@@ -1286,12 +1276,13 @@
               </div>
               <h3>APIs & microsserviços</h3>
               <p>
-                APIs para múltiplos setores, integrações com serviços externos e
-                arquitetura limpa, com TDD, SOLID e padrões de projeto.
+                APIs e microsserviços em Node.js, TypeScript e NestJS,
+                integrações com serviços externos e Arquitetura Limpa, com TDD,
+                SOLID e padrões de projeto.
               </p>
               <div class="tags">
-                <span class="tag">NestJS</span><span class="tag">Express</span
-                ><span class="tag">FastAPI</span
+                <span class="tag">Node.js</span><span class="tag">NestJS</span
+                ><span class="tag">TypeScript</span
                 ><span class="tag">Clean Arch</span>
               </div>
             </article>
@@ -1311,14 +1302,14 @@
               </div>
               <h3>Pagamentos & ledger</h3>
               <p>
-                Fluxos de double-entry, integrações com provedores de pagamento
-                e modelagem de dados transacionais pensada para consistência e
-                auditoria.
+                Ledger double-entry com mais de 100 mil transações por mês,
+                integração completa com a Pagar.me e fallback entre provedores,
+                com cada movimentação consistente, rastreável e auditável.
               </p>
               <div class="tags">
                 <span class="tag">double-entry</span
-                ><span class="tag">PostgreSQL</span
-                ><span class="tag">idempotência</span>
+                ><span class="tag">Pagar.me</span><span class="tag">PIX</span
+                ><span class="tag">subadquirência</span>
               </div>
             </article>
             <article class="card reveal">
@@ -1362,9 +1353,8 @@
               </div>
               <h3>Legado .NET sem medo</h3>
               <p>
-                Manutenção e evolução de monolitos em C# / .NET com
-                funcionalidades críticas, reduzindo risco em ambientes de alta
-                complexidade.
+                Monolito legado em C# / .NET mantido estável enquanto novos
+                serviços nasciam em Node.js e NestJS, sem parar o produto.
               </p>
               <div class="tags">
                 <span class="tag">C#</span><span class="tag">.NET</span
@@ -1387,11 +1377,13 @@
               </div>
               <h3>Cloud, infra & observabilidade</h3>
               <p>
-                Deploy e operação em AWS, containers com Docker e Kubernetes,
-                infraestrutura como código e troubleshooting em produção.
+                Serviços em produção na AWS, containers com Docker e Kubernetes,
+                infraestrutura como código e investigação de problemas em
+                produção.
               </p>
               <div class="tags">
-                <span class="tag">AWS</span><span class="tag">Kubernetes</span
+                <span class="tag">AWS</span><span class="tag">GCP</span
+                ><span class="tag">Kubernetes</span
                 ><span class="tag">Terraform</span
                 ><span class="tag">Datadog</span>
               </div>
@@ -1411,12 +1403,12 @@
               </div>
               <h3>Tempo real & alta demanda</h3>
               <p>
-                Comunicação via Socket e CDN para cenários de muitos acessos
-                simultâneos e baixa latência.
+                Sockets para 1 a 5 mil usuários simultâneos com baixa latência,
+                e CDN que reduziu em 90% o tempo de carregamento.
               </p>
               <div class="tags">
                 <span class="tag">WebSocket</span><span class="tag">CDN</span
-                ><span class="tag">filas</span>
+                ><span class="tag">Redis</span><span class="tag">filas</span>
               </div>
             </article>
           </div>
@@ -1429,48 +1421,79 @@
           <h2 class="reveal">Por onde passei</h2>
           <div class="tl">
             <div class="job reveal">
-              <div class="when">01/2025 — <span class="now">atual</span></div>
+              <div class="when">01/2025 — 11/2026</div>
               <div>
                 <h3>Engenheiro de Software <span>· Octus Hub</span></h3>
-                <div class="where">Goiânia, GO · Remoto</div>
+                <div class="where">Goiânia, GO · Remoto · PJ</div>
                 <ul>
                   <li>
-                    Desenvolvimento de sistemas de pagamento, responsável por
-                    fluxos de ledger/double-entry com consistência e
-                    rastreabilidade das transações.
+                    Trouxe estabilidade ao fluxo de pagamentos dos principais
+                    produtos da empresa com um subadquirente interno,
+                    centralizando os pagamentos e isolando erros, o que reduziu
+                    chamados e deu mais assertividade às decisões de negócio.
                   </li>
                   <li>
-                    Modelagem e persistência de dados transacionais em
-                    PostgreSQL.
+                    Assumi o ledger double-entry do sistema de subadquirência,
+                    com mais de 100 mil transações por mês, modelando os
+                    lançamentos em PostgreSQL para que cada movimentação fosse
+                    consistente, rastreável e auditável.
                   </li>
                   <li>
-                    Filas para comunicação assíncrona entre serviços em
-                    processos críticos de negócio.
+                    Desacoplei os serviços com filas e processamento
+                    assíncrono, evitando que a falha de um serviço
+                    interrompesse o fluxo de pagamentos.
                   </li>
-                  <li>Deploy e operação de aplicações na AWS.</li>
+                  <li>
+                    Mantive 3 serviços em produção na AWS, com Node.js, NestJS
+                    e TypeScript.
+                  </li>
                 </ul>
               </div>
             </div>
             <div class="job reveal">
-              <div class="when">10/2024 — <span class="now">atual</span></div>
+              <div class="when">10/2024 — 06/2026</div>
               <div>
                 <h3>
                   Desenvolvedor de Software <span>· MYCLOSE Community</span>
                 </h3>
-                <div class="where">Goiânia, GO · Remoto</div>
+                <div class="where">Goiânia, GO · Remoto · PJ, meio período</div>
                 <ul>
-                  <li>Integrações com sistemas de pagamento.</li>
                   <li>
-                    PostgreSQL e filas para processamento assíncrono e
-                    desacoplamento entre serviços.
+                    Habilitei os pagamentos da plataforma com a integração
+                    completa à Pagar.me (cartão, PIX, boleto, recebedores e
+                    transferências) e fallback entre provedores, processando
+                    cerca de 60 mil transações por mês e dobrando o volume
+                    financeiro movimentado.
                   </li>
                   <li>
-                    Infraestrutura AWS, incluindo configuração de CDN para
-                    distribuição de conteúdo.
+                    Implementei comunicação em tempo real via sockets para 1 a
+                    5 mil usuários simultâneos, mantendo baixa latência.
                   </li>
                   <li>
-                    Comunicação em tempo real via Socket para cenários de alta
-                    demanda e baixa latência.
+                    Reduzi em 90% o tempo de carregamento de conteúdo
+                    configurando CDN na AWS, com ganhos também em segurança.
+                  </li>
+                  <li>
+                    Mantive a aplicação estável em picos de uso movendo o
+                    processamento pesado para filas assíncronas.
+                  </li>
+                  <li>
+                    Orientei estagiários e devs júnior e participei das decisões
+                    técnicas sobre infraestrutura, integrações, stack e padrões
+                    de desenvolvimento.
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="job reveal">
+              <div class="when">03/2024 — 09/2024</div>
+              <div>
+                <h3>Desenvolvedor Freelancer</h3>
+                <div class="where">Remoto</div>
+                <ul>
+                  <li>
+                    Projetos freelance de desenvolvimento backend e
+                    aprofundamento técnico por meio de estudos.
                   </li>
                 </ul>
               </div>
@@ -1479,26 +1502,31 @@
               <div class="when">10/2022 — 02/2024</div>
               <div>
                 <h3>Desenvolvedor Back-End <span>· Kenlo</span></h3>
-                <div class="where">Campinas, SP</div>
+                <div class="where">Campinas, SP · Proptech</div>
                 <ul>
                   <li>
-                    Manutenção e novas funcionalidades nos dois principais
-                    produtos da empresa (CRM e CMS).
+                    Evoluí os dois principais produtos da empresa, CRM e CMS
+                    usados por mais de 8 mil imobiliárias, mantendo estável um
+                    monolito legado em C# / .NET enquanto novos serviços eram
+                    criados em Node.js e NestJS.
                   </li>
                   <li>
-                    Evolução de funcionalidades críticas em monolito legado C# /
-                    .NET.
+                    Dei aos clientes autonomia para criar suas próprias páginas
+                    construindo o construtor de landing pages do CMS.
                   </li>
                   <li>
-                    Mensageria com AWS SNS e SQS; PostgreSQL e SQL Server.
-                  </li>
-                  <li>Integrações com Go Cache, PowerDNS e Clicksign.</li>
-                  <li>
-                    Docker, Kubernetes, Terraform e observabilidade com Datadog.
+                    Criei um dashboard de dados com imóveis cadastrados,
+                    fechamentos e comissões, dando visibilidade sobre o status
+                    geral da plataforma.
                   </li>
                   <li>
-                    Arquitetura Limpa, TDD, SOLID e padrões de projeto;
-                    dashboards e landing pages no CMS.
+                    Tornei a comunicação entre serviços mais resiliente com AWS
+                    SQS e SNS; integrei GoCache, PowerDNS e Clicksign.
+                  </li>
+                  <li>
+                    Automatizei provisionamento e deploy com Docker, Kubernetes
+                    e Terraform; monitorei e investiguei problemas em produção
+                    com Datadog.
                   </li>
                 </ul>
               </div>
@@ -1512,21 +1540,28 @@
                 <div class="where">Juazeiro do Norte, CE · Software house</div>
                 <ul>
                   <li>
-                    Projetos para clientes de diferentes setores, com
-                    levantamento de regras de negócio e entregas em ciclos
-                    curtos.
+                    Atuei em 4 projetos para clientes de saúde, eventos, varejo
+                    e agronegócio, sendo responsável pela entrega de ponta a
+                    ponta de 2 deles.
                   </li>
-                  <li>CRM, CMS, dashboards e sistemas analíticos.</li>
-                  <li>APIs para saúde, eventos e agronegócio.</li>
                   <li>
-                    Integrações complexas com serviços externos, incluindo
-                    pagamentos.
+                    Viabilizei a venda online de ingressos construindo a API do
+                    aplicativo e a integração com o serviço de pagamento.
+                  </li>
+                  <li>
+                    Digitalizei a gestão de plantões médicos estruturando a API
+                    de um aplicativo para gerenciamento e aquisição de plantões.
+                  </li>
+                  <li>
+                    Conectei o ponto de venda de um cliente do setor de
+                    fruticultura a serviços externos por meio de uma API de
+                    integração.
                   </li>
                 </ul>
               </div>
             </div>
             <div class="job reveal">
-              <div class="when">01/2020 — 12/2020</div>
+              <div class="when">02/2020 — 01/2021</div>
               <div>
                 <h3>
                   Pesquisador Voluntário & Dev Web
@@ -1534,7 +1569,11 @@
                 </h3>
                 <div class="where">Crato, CE</div>
                 <ul>
-                  <li>Painel administrativo integrado a Arduino e IoT.</li>
+                  <li>
+                    Desenvolvi um painel administrativo web integrado a Arduino
+                    e dispositivos IoT, permitindo monitorar e controlar os
+                    dispositivos pela web.
+                  </li>
                 </ul>
               </div>
             </div>
@@ -1545,10 +1584,10 @@
       <section id="projetos">
         <div class="wrap">
           <div class="label reveal">// projetos pessoais</div>
-          <h2 class="reveal">Do código ao produto no ar</h2>
+          <h2 class="reveal">Construído por conta própria</h2>
           <p class="intro reveal">
-            Projetos próprios, em que a decisão técnica anda junto com a de
-            produto.
+            Produtos e estudos aplicados, em que a decisão técnica anda junto
+            com a de produto.
           </p>
           <article class="project reveal">
             <div>
@@ -1607,6 +1646,51 @@
               </ul>
             </div>
           </article>
+          <article class="project reveal">
+            <div>
+              <span class="dk">IA · API</span>
+              <h3>Expense Check API</h3>
+              <p>
+                API REST que usa o Google Gemini para extrair a leitura de fotos
+                de medidores de água e gás como dado estruturado.
+              </p>
+              <div class="tags">
+                <span class="tag">Node.js</span><span class="tag">NestJS</span
+                ><span class="tag">TypeScript</span
+                ><span class="tag">Google Gemini</span
+                ><span class="tag">PostgreSQL</span
+                ><span class="tag">TypeORM</span
+                ><span class="tag">Docker Compose</span>
+              </div>
+              <div class="cta">
+                <a
+                  class="btn"
+                  href="https://github.com/Jeferson-Mendes/expense-check-api"
+                  target="_blank"
+                  rel="noopener"
+                  >Ver no GitHub ↗</a
+                >
+              </div>
+            </div>
+            <div>
+              <h4>Destaques</h4>
+              <ul>
+                <li>
+                  Leitura de medidores a partir de uma foto, devolvida pela IA
+                  como dado estruturado.
+                </li>
+                <li>
+                  Etapa de confirmação humana sobre o resultado da IA antes de
+                  ele valer.
+                </li>
+                <li>Validação das entradas e tratamento de erros na API.</li>
+                <li>
+                  PostgreSQL com TypeORM e ambiente containerizado com Docker
+                  Compose.
+                </li>
+              </ul>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -1616,21 +1700,17 @@
           <h2 class="reveal">Ferramentas do dia a dia</h2>
           <div class="stack">
             <div class="sgroup reveal">
-              <h4>Linguagens</h4>
+              <h4>Linguagens & frameworks</h4>
               <div class="tags">
-                <span class="tag">TypeScript</span
+                <span class="tag">Node.js</span
+                ><span class="tag">TypeScript</span
                 ><span class="tag">JavaScript</span
-                ><span class="tag">C# / .NET</span
-                ><span class="tag">Python</span><span class="tag">Java</span>
-              </div>
-            </div>
-            <div class="sgroup reveal">
-              <h4>Frameworks</h4>
-              <div class="tags">
-                <span class="tag">NestJS</span
+                ><span class="tag">NestJS</span
                 ><span class="tag">Express.js</span
-                ><span class="tag">FastAPI</span
-                ><span class="tag">React.js</span>
+                ><span class="tag">C# / .NET</span
+                ><span class="tag">Go</span
+                ><span class="tag">Python (FastAPI)</span
+                ><span class="tag">Java</span><span class="tag">React</span>
               </div>
             </div>
             <div class="sgroup reveal">
@@ -1638,20 +1718,35 @@
               <div class="tags">
                 <span class="tag">PostgreSQL</span
                 ><span class="tag">SQL Server</span
-                ><span class="tag">MongoDB</span>
+                ><span class="tag">MySQL</span><span class="tag">MongoDB</span
+                ><span class="tag">TypeORM</span
+                ><span class="tag">modelagem de dados</span>
               </div>
             </div>
             <div class="sgroup reveal">
-              <h4>Mensageria</h4>
+              <h4>Mensageria & cache</h4>
               <div class="tags">
                 <span class="tag">RabbitMQ</span><span class="tag">BullMQ</span
-                ><span class="tag">SQS</span><span class="tag">SNS</span>
+                ><span class="tag">SQS</span><span class="tag">SNS</span
+                ><span class="tag">Redis</span
+                ><span class="tag">WebSockets</span>
+              </div>
+            </div>
+            <div class="sgroup reveal">
+              <h4>Pagamentos</h4>
+              <div class="tags">
+                <span class="tag">Pagar.me</span
+                ><span class="tag">cartão · PIX · boleto</span
+                ><span class="tag">recebedores</span
+                ><span class="tag">ledger double-entry</span
+                ><span class="tag">subadquirência</span>
               </div>
             </div>
             <div class="sgroup reveal">
               <h4>Cloud & DevOps</h4>
               <div class="tags">
-                <span class="tag">AWS (EC2, S3, SQS, SES)</span
+                <span class="tag">AWS (EC2, S3, SQS, SNS, SES, CDN)</span
+                ><span class="tag">Google Cloud</span
                 ><span class="tag">Docker</span
                 ><span class="tag">Kubernetes</span
                 ><span class="tag">Terraform</span
@@ -1660,12 +1755,15 @@
               </div>
             </div>
             <div class="sgroup reveal">
-              <h4>Observabilidade & IA</h4>
+              <h4>Qualidade, IA & métodos</h4>
               <div class="tags">
-                <span class="tag">New Relic</span
-                ><span class="tag">Datadog</span
+                <span class="tag">TDD</span><span class="tag">Datadog</span
+                ><span class="tag">New Relic</span
+                ><span class="tag">Google Gemini</span
+                ><span class="tag">Claude</span
                 ><span class="tag">GitHub Copilot</span
-                ><span class="tag">Claude</span>
+                ><span class="tag">Scrum</span><span class="tag">Kanban</span
+                ><span class="tag">Git Flow</span>
               </div>
             </div>
           </div>
@@ -1675,34 +1773,40 @@
       <section id="evolucao">
         <div class="wrap">
           <div class="label reveal">// evolução</div>
-          <h2 class="reveal">O que estou aprendendo agora</h2>
-          <span class="wip reveal"
-            ><span class="dot"></span> seção em desenvolvimento</span
-          >
+          <h2 class="reveal">Aprendendo sempre</h2>
           <p class="intro reveal">
-            Cursos, estudos e interesses que estão moldando os meus próximos
-            passos como engenheiro de software.
+            Estudos e certificações que estão moldando os meus próximos passos
+            como engenheiro de software.
           </p>
           <div class="learn">
             <article class="card reveal">
-              <span class="st">interesse atual</span>
+              <span class="st">em uso</span>
               <h3>Go</h3>
               <p>
-                Simplicidade, concorrência nativa com goroutines e channels e
-                binários leves. Uma linguagem que conversa direto com o que já
-                faço: microsserviços, filas e sistemas de alta demanda.
+                Comecei estudando Go e hoje é a linguagem do back-end do
+                Eloante. Simplicidade, concorrência nativa com goroutines e
+                channels e binários leves, aplicadas a uma API REST real com
+                PostgreSQL, testes de unidade e de integração.
               </p>
               <div class="tags">
                 <span class="tag">goroutines</span
                 ><span class="tag">channels</span
-                ><span class="tag">microsserviços</span
-                ><span class="tag">performance</span>
+                ><span class="tag">API REST</span
+                ><span class="tag">testes</span>
               </div>
             </article>
-            <div class="soon reveal">
+            <article class="card reveal">
+              <span class="st">certificações</span>
               <h3>Cursos & certificações</h3>
-              <p>Em breve: trilhas e cursos que concluí e estou cursando.</p>
-            </div>
+              <ul class="checks">
+                <li>
+                  Galactic Problem-Solver, NASA International Space Apps
+                  Challenge
+                </li>
+                <li>JavaScript do básico ao avançado, com Node.js (Udemy)</li>
+                <li>Introdução à Gestão de Projetos</li>
+              </ul>
+            </article>
           </div>
         </div>
       </section>
@@ -1712,9 +1816,9 @@
           <div class="label">// contato</div>
           <h2>Tem um problema difícil pra resolver?</h2>
           <p>
-            Estou aberto a conversar sobre oportunidades em back-end,
-            microsserviços e arquitetura orientada a eventos, em qualquer
-            domínio.
+            Tenho disponibilidade imediata e estou aberto a oportunidades em
+            back-end, sistemas distribuídos, pagamentos e arquitetura orientada
+            a eventos, em qualquer domínio.
           </p>
           <a class="mail" href="mailto:jefersonmendesdev@gmail.com"
             >jefersonmendesdev@gmail.com</a
@@ -1742,7 +1846,7 @@
     <footer>
       <div class="wrap">
         <span>© <span id="yr"></span> Jeferson Mendes</span>
-        <span>Português nativo · Inglês intermediário</span>
+        <span>Português nativo · Inglês intermediário (leitura técnica)</span>
       </div>
     </footer>
 
@@ -1800,10 +1904,10 @@
           ["ledger.entry.balanced", "fintech"],
           ["property.listing.published", "proptech"],
           ["contract.signed", "proptech"],
-          ["bet.placed", "apostas"],
-          ["odds.updated", "apostas"],
-          ["appointment.scheduled", "saúde"],
-          ["harvest.report.generated", "agro"],
+          ["pix.received", "fintech"],
+          ["recipient.transfer.paid", "fintech"],
+          ["shift.acquired", "saúde"],
+          ["pos.sale.synced", "varejo"],
           ["ticket.issued", "eventos"],
           ["socket.broadcast", "realtime"],
         ];
